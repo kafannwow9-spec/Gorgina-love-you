@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Discord Points Bot",
+  "description": "A Discord bot that tracks user points based on messages in specific categories, with a leaderboard and admin controls.",
+  "requestFramePermissions": []
+}
